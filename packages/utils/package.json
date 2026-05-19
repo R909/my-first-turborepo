@@ -1,0 +1,15 @@
+{
+  "name": "@my-app/utils",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "dev": "node index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
