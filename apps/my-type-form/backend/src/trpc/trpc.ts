@@ -1,7 +1,7 @@
 import {initTRPC} from "@trpc/server";
 
-export const t = initTRPC.create();
+export const trpcContext = initTRPC.create();
 
-export const router = t.router;
+export const router = trpcContext.router;
 
-export const publicProcedure = t.procedure;
+export const publicProcedure = trpcContext.procedure;

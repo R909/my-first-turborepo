@@ -18,3 +18,14 @@ export const authRouter = router({
       };
     }),
 });
+
+export const msgRouter = router({
+    msg: publicProcedure
+        .query(async () => {
+            return {
+                message: "hello"
+            }
+        })
+});
+
+export type AppRouter = typeof msgRouter;
